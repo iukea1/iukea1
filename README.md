@@ -18,6 +18,12 @@ I build data pipelines and the tools that sit on top of them, mostly for **optio
 
 Python · DuckDB / DuckLake · PostgreSQL · Dagster · TypeScript · Next.js · Docker · Elasticsearch
 
+#### 🛡️ Security tooling
+
+**[easm-replay](https://github.com/iukea1/easm-replay)**: an attack-surface pipeline that keeps scanner evidence immutable and rebuilds the inventory as versioned PostgreSQL projections, so a better parser means replaying old evidence instead of re-scanning anyone. Dockerized, with a guided demo.
+
+**[recon-recursion](https://github.com/iukea1/recon-recursion)**: bbot in Docker with reusable presets for subdomain enumeration, screenshots, port scans and nuclei.
+
 #### 🗄️ From the security years
 
 [elasticsearch-grok-patterns](https://github.com/iukea1/elasticsearch-grok-patterns) · [cisco-firepower-ips-pipeline](https://github.com/iukea1/cisco-firepower-ips-pipeline)
