@@ -20,4 +20,4 @@ Python · DuckDB / DuckLake · PostgreSQL · Dagster · TypeScript · Next.js ·
 
 #### 🗄️ From the security years
 
-[ElasticSearch-Grok-patterns](https://github.com/iukea1/ElasticSearch-Grok-patter) · [Cisco Firepower IPS pipeline](https://github.com/iukea1/Cisco_Firepower_IPS_Pipeline)
+[elasticsearch-grok-patterns](https://github.com/iukea1/elasticsearch-grok-patterns) · [cisco-firepower-ips-pipeline](https://github.com/iukea1/cisco-firepower-ips-pipeline)
