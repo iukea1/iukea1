@@ -23,7 +23,6 @@ Version 0.1, not yet tested on a real AWS account. The demo runs locally without
 - **Find it.** Asset inventory with screenshots, acquired companies, and systems missing from your cloud accounts.
 - **Fix it.** Ranked exposures, attack paths, owners and tickets, and a re-check that proves each fix.
 - **Track it.** Changes between scans, reports, audit evidence, and a GitHub Action for nightly runs.
-- **Scan safely.** A scope file records who gave permission, with set hours, speed limits and an emergency stop.
 
 Try it on a made-up company with `./bbot.sh demo`. *Python · Docker · MIT*
 
