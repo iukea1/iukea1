@@ -1,57 +1,27 @@
-# Hi, I'm iukea 👋
+I build security tools and data pipelines. My background is in threat hunting. My current work covers cloud detection, attack surface management, and data platforms for options trading and nonprofit grants.
 
-I build data pipelines and the tools that sit on top of them, mostly for **options traders**, **nonprofit grant data** and **security teams**. I spent years in threat hunting, living inside Elasticsearch. These days I still live in a database, just a smaller, duck-shaped one.
+## Security
 
-📍 Reno, NV
+**[Streamgauge](https://github.com/iukea1/streamgauge)**<br>
+A detection engine for AWS CloudTrail that runs Sigma rules. When missing data prevents a rule from reaching a verdict, it reports that, holds the event, and evaluates it again once the data is repaired. Version 0.1; not yet tested on a live AWS account.<br>
+<sub>Rust, Terraform, CloudFormation. Apache-2.0</sub>
 
-## 🛡️ Open-source security tools
+**[recon-recursion](https://github.com/iukea1/recon-recursion)**<br>
+A self-hosted attack surface management application built on [BBOT](https://github.com/blacklanternsecurity/bbot). It inventories internet-facing assets, ranks exposures, verifies fixes, and tracks changes between scans.<br>
+<sub>Python, Docker. MIT</sub>
 
-### [Streamgauge](https://github.com/iukea1/streamgauge) · new
+**[easm-replay](https://github.com/iukea1/easm-replay)**<br>
+A reference pipeline that stores scanner evidence immutably and rebuilds the asset inventory from it, so parsing improvements do not require new scans.<br>
+<sub>Python, PostgreSQL, Docker. MIT</sub>
 
-**Security detections that tell you when they could not see.** A detection engine for AWS CloudTrail, written in Rust and built to replace StreamAlert. It runs the Sigma rules you already have.
+## Data
 
-- **Three answers, not two.** A rule says yes, no or *unknown*. Unknown events are held and judged again after you fix the cause, so a broken field means a late alert instead of no alert.
-- **No bare zeros.** An empty result is marked quiet, blind or unproven, with the reason.
-- **Little to run.** One queue, one Lambda function and one bucket, deployed with Terraform or CloudFormation.
+**[Duck Pond](https://github.com/iukea1/personal-ducklake)**<br>
+A market data lakehouse with bronze, silver, and gold layers on DuckLake. It includes scheduled ingestion, data quality monitoring, an options backtester, and research studies.<br>
+<sub>Python, DuckDB, Dagster, PostgreSQL. AGPL-3.0</sub>
 
-Version 0.1, not yet tested on a real AWS account. The demo runs locally without one. *Rust · Apache-2.0*
+**Ledgerlight** (private)<br>
+A portfolio ledger for options sellers. It reconstructs roll chains from broker history and calculates the breakeven for each stock.
 
-### [recon-recursion](https://github.com/iukea1/recon-recursion) · major update
-
-**See everything your company exposes to the internet, where it came from, and how to close it.** It began as presets for the [BBOT](https://github.com/blacklanternsecurity/bbot) scanner and is now a full attack-surface app that runs on your own machine.
-
-- **Find it.** Asset inventory with screenshots, acquired companies, and systems missing from your cloud accounts.
-- **Fix it.** Ranked exposures, attack paths, owners and tickets, and a re-check that proves each fix.
-- **Track it.** Changes between scans, reports, audit evidence, and a GitHub Action for nightly runs.
-
-Try it on a made-up company with `./bbot.sh demo`. *Python · Docker · MIT*
-
-### [easm-replay](https://github.com/iukea1/easm-replay)
-
-An attack-surface pipeline that keeps scanner evidence immutable and rebuilds the inventory as versioned PostgreSQL projections. A better parser means replaying old evidence instead of re-scanning anyone. *Python · PostgreSQL · Docker · MIT*
-
-## 📈 Data and markets
-
-### [Duck Pond](https://github.com/iukea1/personal-ducklake)
-
-A market-data lakehouse I run at home, published as `personal-ducklake`. Alpaca, SEC EDGAR, Treasury, Cboe, Yahoo and Ken French feed bronze → silver → gold tables in DuckLake (Postgres catalog, Parquet on S3), scheduled from Dagster.
-
-It comes with a data-quality dashboard, an options backtester (Optlab) and about 20 research studies that each end in a decision. Built largely with Claude Code agents. No market data included. *Python · AGPL-3.0*
-
-### Ledgerlight (private for now)
-
-A portfolio ledger for options sellers. Tracking your real P&L after a position has been rolled ten times across strikes and expirations is miserable, so Ledgerlight rebuilds every roll chain from your broker history and gives you a true breakeven per stock.
-
-On my own account it rebuilt 2,300+ chains; the worst one has 33 rolls. Works with tastytrade today, with other brokers in progress.
-
-### Grant data (private for now)
-
-Pipelines over IRS 990 e-filings and federal grant programs, built to help nonprofits find funding.
-
-## 🧰 Tools I reach for
-
-| Area | Tools |
-| --- | --- |
-| **Data** | Python · DuckDB / DuckLake · PostgreSQL · Dagster |
-| **Security** | Rust · Sigma · BBOT · nuclei · Elasticsearch |
-| **Apps and infrastructure** | TypeScript · Next.js · Docker · AWS · Terraform |
+**Grant data** (private)<br>
+Pipelines over IRS 990 filings and federal grant programs that help nonprofits find funding.
