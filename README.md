@@ -29,7 +29,7 @@ Try it on a made-up company with `./bbot.sh demo`. *Python · Docker · MIT*
 
 ### [easm-replay](https://github.com/iukea1/easm-replay)
 
-An attack-surface pipeline that keeps scanner evidence immutable and rebuilds the inventory as versioned PostgreSQL projections. A better parser means replaying old evidence instead of re-scanning anyone. *Python · PostgreSQL · Docker*
+An attack-surface pipeline that keeps scanner evidence immutable and rebuilds the inventory as versioned PostgreSQL projections. A better parser means replaying old evidence instead of re-scanning anyone. *Python · PostgreSQL · Docker · MIT*
 
 ## 📈 Data and markets
 
@@ -48,10 +48,6 @@ On my own account it rebuilt 2,300+ chains; the worst one has 33 rolls. Works wi
 ### Grant data (private for now)
 
 Pipelines over IRS 990 e-filings and federal grant programs, built to help nonprofits find funding.
-
-## 📡 Also running
-
-**[Radar](https://github.com/iukea1/radar-dev1)**: my deployment of [Radar](https://github.com/Scognamiglio1969/radar-intelligence), an open-source media-intelligence and social-listening app by [@Scognamiglio1969](https://github.com/Scognamiglio1969). So far I've updated its dependencies to clear security alerts. *TypeScript · AGPL-3.0*
 
 ## 🧰 Tools I reach for
 
