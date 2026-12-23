@@ -55,7 +55,3 @@ Pipelines over IRS 990 e-filings and federal grant programs, built to help nonpr
 | **Data** | Python · DuckDB / DuckLake · PostgreSQL · Dagster |
 | **Security** | Rust · Sigma · BBOT · nuclei · Elasticsearch |
 | **Apps and infrastructure** | TypeScript · Next.js · Docker · AWS · Terraform |
-
-## 🗄️ From the security years
-
-[elasticsearch-grok-patterns](https://github.com/iukea1/elasticsearch-grok-patterns) · [cisco-firepower-ips-pipeline](https://github.com/iukea1/cisco-firepower-ips-pipeline)
